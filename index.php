@@ -40,6 +40,7 @@ $conn = null;
         <td><?= htmlspecialchars($book["title"]) ?></td>
         <td><?= $book["pages"] ?></td>
         <td><a href="delete.php?id=<?= (int) $book["bookID"] ?>">Delete</a></td>
+        <td><a href="edit.php?id=<?= (int) $book["bookID"] ?>">Edit</a></td>
       </tr>
     <?php endforeach; ?>
   </table>
